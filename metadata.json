@@ -1,0 +1,6 @@
+{
+  "name": "AI Wedding Finder India",
+  "description": "Automatic AI-powered public wedding event discovery, location intelligence, and OpenStreetMap venue explorer across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
